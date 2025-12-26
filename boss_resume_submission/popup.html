@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boss直聘批量投递</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Boss直聘批量投递</h1>
+    </div>
+    
+    <div class="status-section">
+      <div class="status-item">
+        <span class="label">状态:</span>
+        <span id="status" class="value">就绪</span>
+      </div>
+      <div class="status-item">
+        <span class="label">进度:</span>
+        <span id="progress" class="value">-</span>
+      </div>
+      <div class="status-item">
+        <span class="label">消息:</span>
+        <span id="message" class="value">等待开始</span>
+      </div>
+    </div>
+    
+    <div class="controls">
+      <button id="startBtn" class="btn btn-primary">开始投递</button>
+      <button id="stopBtn" class="btn btn-secondary" disabled>停止</button>
+    </div>
+    
+    <div class="info-section">
+      <h3>使用说明:</h3>
+      <ol>
+        <li>打开Boss直聘岗位列表页面</li>
+        <li>点击"开始投递"按钮</li>
+        <li>插件会自动滚动加载所有岗位</li>
+        <li>然后逐个打开岗位并投递简历</li>
+        <li>可以随时点击"停止"按钮中断</li>
+      </ol>
+    </div>
+    
+    <div class="log-section">
+      <h3>操作日志:</h3>
+      <div id="log" class="log-content"></div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
+
